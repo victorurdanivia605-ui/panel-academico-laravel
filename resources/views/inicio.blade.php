@@ -5,10 +5,13 @@
 @section('contenido')
 <section class="hero">
     <div>
-        <p class="etiqueta">Proyecto Laravel</p>
+        <p class="etiqueta">Proyecto Laravel - EF4</p>
         <h1>Panel académico personal</h1>
-        <p>Una aplicación sencilla para mostrar información del estudiante, materias, proyectos y un formulario de contacto.</p>
-        <a class="boton" href="{{ route('materias') }}">Ver materias</a>
+        <p>Aplicación web funcional para presentar información del estudiante, materias, proyectos, datos dinámicos y un formulario de contacto validado.</p>
+        <div class="acciones">
+            <a class="boton" href="{{ route('materias') }}">Ver materias</a>
+            <a class="boton boton-secundario" href="{{ route('requisitos') }}">Ver requisitos EF4</a>
+        </div>
     </div>
 </section>
 
@@ -25,5 +28,17 @@
         <span>{{ $estadisticas['promedio'] }}</span>
         <p>Promedio general</p>
     </article>
+</section>
+
+<section class="tarjeta">
+    <h2>Presentación del proyecto</h2>
+    <div class="grid-tarjetas">
+        @foreach($presentacion as $item)
+            <article class="mini-card">
+                <h3>{{ $item['titulo'] }}</h3>
+                <p>{{ $item['texto'] }}</p>
+            </article>
+        @endforeach
+    </div>
 </section>
 @endsection

@@ -14,6 +14,7 @@
         <a href="{{ route('perfil') }}">Perfil</a>
         <a href="{{ route('materias') }}">Materias</a>
         <a href="{{ route('proyectos') }}">Proyectos</a>
+        <a href="{{ route('requisitos') }}">EF4</a>
         <a href="{{ route('contacto') }}">Contacto</a>
     </nav>
 </header>
@@ -23,7 +24,7 @@
 </main>
 
 <footer class="pie">
-    <p>Proyecto académico con Laravel, Blade, rutas, controladores y base de datos.</p>
+    <p>Proyecto académico con Laravel, Blade, PHP POO, rutas, controladores, base de datos y CSS externo.</p>
 </footer>
 </body>
 </html>

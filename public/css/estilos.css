@@ -216,3 +216,45 @@ th {
         overflow-x: auto;
     }
 }
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.boton-secundario {
+    background: #ffffff;
+    color: var(--principal);
+    border: 1px solid var(--principal);
+}
+
+.mini-card {
+    background: var(--principal-claro);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.mini-card h3 {
+    margin-top: 0;
+    color: var(--principal);
+}
+
+.requisito {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.check {
+    display: inline-grid;
+    place-items: center;
+    min-width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #e6f4ea;
+    color: var(--verde);
+    font-weight: bold;
+}
